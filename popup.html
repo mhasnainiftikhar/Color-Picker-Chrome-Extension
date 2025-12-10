@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h2>Color Picker</h2>
+
+  <button id="pickColorBtn">Pick Color</button>
+
+  <div id="currentColor" class="hidden">
+    <h3>Selected Color</h3>
+
+    <div id="colorBox"></div>
+
+    <p>HEX: <span id="hexVal"></span> <button class="copyBtn" data-type="hex">Copy</button></p>
+    <p>RGB: <span id="rgbVal"></span> <button class="copyBtn" data-type="rgb">Copy</button></p>
+    <p>HSL: <span id="hslVal"></span> <button class="copyBtn" data-type="hsl">Copy</button></p>
+  </div>
+
+  <hr />
+
+  <h3>Color History</h3>
+  <div id="history"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

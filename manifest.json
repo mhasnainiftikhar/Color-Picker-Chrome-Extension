@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Color Picker",
+  "version": "2.0",
+  "description": "Pick colors + save history + copy HEX/RGB/HSL",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
